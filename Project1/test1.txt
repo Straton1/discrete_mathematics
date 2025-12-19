@@ -1,0 +1,10 @@
+
+?
+
+Queries:
+  marriedTO ('Bea' , 'Zed')?
+
+Rules:
+  marriedTo( X,Y ) :- marriedTo(Y,X) .
+
+
